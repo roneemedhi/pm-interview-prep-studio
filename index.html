@@ -292,6 +292,7 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;color:var(--muted)
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<script src="https://auth.productbyronee.me/admin-check.js"></script>
 <script>
 "use strict";
 var QUESTIONS = [
@@ -465,6 +466,9 @@ document.getElementById("copyBtn").addEventListener("click",function(){
       function(){ toast("Copy failed — select the note text manually."); });
   } else { toast("Select the note text and copy it manually."); }
 });
+
+/* Admin access (shared auth): full access, no payment. */
+(function(){function adminUnlock(){document.documentElement.classList.add('admin-full-access');}window.addEventListener('admin-unlocked',adminUnlock);if(window.__adminReady)window.__adminReady.then(function(a){if(a)adminUnlock();});})();
 </script>
 </body>
 </html>
