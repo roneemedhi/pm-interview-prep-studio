@@ -1,26 +1,56 @@
 # PM Interview Prep Studio
 
-Self-contained static site (single `index.html`, no build step, no external assets) for Cloudflare Pages at ₹0.
+Product management interviews go better with structure. Panic rarely helps anyone think clearly.
 
-- **Repo (private, to be created by parent):** `pm-interview-prep-studio`
-- **Subdomain:** `interview.productbyronee.me`
-- **Free:** 12-question sample set, framework hints, timer, self-scoring (localStorage only)
-- **Paid:** Full pack + one mock session enquiry — **₹999** one-time
-- **Payments paused:** ₹999 package is enquiry only with the generated enquiry note/reference. Do not pay yet; delivery is arranged only after written enquiry confirmation. No automatic unlock.
-- **Claims:** No job/interview/salary guarantee anywhere; stated in hero, pricing, enquiry note and policies.
+This studio gives you realistic questions, a framework hint for each one, a timer, and a simple way to score yourself, so practice feels like rehearsal rather than cramming.
 
-## Deploy (parent, later)
-1. Create private GitHub repo `pm-interview-prep-studio`, push this folder.
-2. Cloudflare Pages → connect repo (or direct upload zip) → no build command, output dir `/`.
-3. Add custom domain `interview.productbyronee.me`.
+🚀 **Live Interactive Demo:** [Launch App](https://interview.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-## Payments paused — enquiry only (fail-closed, 18 Dec 2026)
+![PM Interview Prep Studio home page, practise PM interviews with structure, not panic, above a spotlight studio scene](docs/preview-desktop.jpg)
 
-Do not pay for PM Interview Prep Studio (₹999 full pack + one mock session) right now and do not deploy any old zip containing a payment link.
-Paid options are enquiry only until fixed payment links are verified:
-- Email: mailto:ronee@productbyronee.me (subject: Enquiry: PM Interview Prep Studio — ₹999 full pack + one mock session)
-- LinkedIn: https://www.linkedin.com/in/roneemedhi
-- Portfolio: https://productbyronee.me
+## Who it is for
 
-Free mode is unchanged. Existing buyers keep their existing entitlement / activation code where the app has one; do not delete entitlements.
-Local patch only: not deployed, committed or pushed.
+Product managers preparing for interviews, from associate level to Head of Product, who want structured practice across the common round types.
+
+## What it does
+
+- **Free sample set:** 12 sample questions across 6 categories, product sense, execution, strategy, estimation, AI product and behavioural.
+- **Framework hint for every question:** reveal the structure after you have tried answering out loud or in notes.
+- **Practice timer:** a suggested 25 minute round timer, with 10 and 45 minute options, plus pause and reset.
+- **Self-scoring:** score each answer from 1 to 5 and track progress on the free set. Scores stay in your browser.
+- **Frameworks cheat-sheet:** six reusable structures for the round types above.
+- **Filters and random practice:** filter by difficulty or category, or pull a random question.
+
+## What to try first
+
+1. Pick the category you find hardest.
+2. Start the timer and answer one question out loud.
+3. Reveal the framework hint, then score yourself honestly.
+
+## Status and pricing
+
+The sample set is free, with no sign-up. The full pack with a mock session is listed at ₹999 one-time, enquiry only while payments are paused, so do not pay yet. Delivery is arranged only after written enquiry confirmation, via the enquiry form in the app or [productbyronee.me](https://productbyronee.me).
+
+This is practice material and feedback. It does not guarantee a job, an interview call, or any hiring outcome.
+
+## Run locally
+
+There is no build step and no package to install. Clone the repository and serve the root with any static file server:
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Tech stack
+
+A single static `index.html` with vanilla JavaScript and CSS, plus a Three.js spotlight scene. Scores are saved only in the browser with localStorage.
+
+## Contributing
+
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, keep changes focused, and run `node tests/smoke.test.mjs` before submitting. Never commit secrets or personal information.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
