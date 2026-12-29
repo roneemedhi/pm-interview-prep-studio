@@ -9,6 +9,8 @@ This studio gives you realistic questions, a framework hint for each one, a time
 
 ![PM Interview Prep Studio home page, practise PM interviews with structure, not panic, above a spotlight studio scene](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 Product managers preparing for interviews, from associate level to Head of Product, who want structured practice across the common round types.
