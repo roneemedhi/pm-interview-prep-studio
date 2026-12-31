@@ -7,7 +7,7 @@ This studio gives you realistic questions, a framework hint for each one, a time
 🚀 **Live Interactive Demo:** [Launch App](https://interview.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-![PM Interview Prep Studio home page, practise PM interviews with structure, not panic, above a spotlight studio scene](docs/preview-desktop.jpg)
+![PM Interview Prep Studio home page, practise PM interviews with structure, not panic, with round-type practice options](docs/preview-desktop.jpg)
 
 ![Phone preview](docs/preview-phone.jpg)
 
@@ -47,7 +47,7 @@ python3 -m http.server 8000
 
 ## Tech stack
 
-A single static `index.html` with vanilla JavaScript and CSS, plus a Three.js spotlight scene. Scores are saved only in the browser with localStorage.
+A static page with vanilla JavaScript and CSS in `src/`, plus an external pre-paint `theme.js` for light and dark themes. Scores are saved only in the browser with localStorage.
 
 ## Contributing
 

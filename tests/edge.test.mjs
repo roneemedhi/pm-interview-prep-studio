@@ -1,0 +1,13 @@
+import assert from "node:assert";
+import { createRequire } from "node:module";
+const require = createRequire(import.meta.url);
+const L = require("../src/app.js");
+assert.equal(L.clampNumber(2000000), 1000000);
+assert.equal(L.clampNumber(-1), 0);
+assert.deepEqual(L.sanitizeScores({ q1: 1000000, q2: 0, q3: "4", q4: "x", nope: 5 }), { q1: 5, q3: 4 });
+assert.deepEqual(L.sanitizeScores(null), {});
+assert.equal(L.sanitizeTimerSeconds(1000000), 7200);
+assert.equal(L.sanitizeTimerSeconds(-30), 0);
+assert.equal(L.sanitizeTimerSeconds("abc"), 0);
+assert.equal(L.sanitizeTimerSeconds(1500), 1500);
+console.log("pm-interview-prep-studio edge tests passed");
